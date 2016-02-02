@@ -1,1 +1,2 @@
 * [POC's Visualization feature wishlist](https://github.com/lsst-camera-visualization/main/files/92780/POC.s.Visualization.feature.wishlist.tg.xlsx).
+* [README](https://github.com/lsst-camera-visualization/lsst_firefly/blob/master/README.md) file to run Firefly in the UIUC user environment.
